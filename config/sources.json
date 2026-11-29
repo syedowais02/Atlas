@@ -1,0 +1,18 @@
+{
+  "intervalHours": 24,
+  "staleAfterHours": 26,
+  "requestTimeoutMs": 15000,
+  "maxResponseBytes": 2097152,
+  "concurrency": 3,
+  "perHostDelayMs": 800,
+  "maxDetailSources": 106,
+  "maxNewDetailSources": 20,
+  "discovery": {
+    "icannFellowships": {"enabled": true, "url": "https://www.icann.org/fellowshipprogram"},
+    "goWiki": {"enabled": true, "url":"https://go.dev/wiki/Conferences"},
+    "confsTech": {"enabled": true, "topics": ["golang", "cpp", "devops", "sre", "api", "networking", "opensource", "testing", "data", "python"]},
+    "devopsdays": {"enabled": true, "url": "https://devopsdays.org/events/"},
+    "fossUnited": {"enabled": true, "url": "https://fossunited.org/events"}
+  },
+  "notes": "ICANN fellowship rounds are discovered by meeting number. Supported organizer pages refresh funding terms. Other awards use researched terms and change monitoring."
+}

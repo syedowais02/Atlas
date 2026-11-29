@@ -1,0 +1,67 @@
+{
+  "checked": "2026-11-29",
+  "additions": [
+    {
+      "event": "GopherCon Europe diversity scholarship",
+      "parentEventId": "gophercon-europe-talk",
+      "place": "Berlin, Germany",
+      "start": "2027-06-14", "end": "2027-06-17",
+      "url": "https://www.gophercon.eu/",
+      "status": "Watch for 2027 applications",
+      "funding": "Conference ticket",
+      "coverage": "A conference ticket. Travel and accommodation depend on available sponsorship.",
+      "eligibility": "Members of underrepresented groups who need financial assistance to attend.",
+      "gaps": "The organizer has yet to announce the 2027 application window, travel allowance or payment method.",
+      "payment": "Travel payment terms pending"
+    },
+    {
+      "event": "Open Nexus India scholarship fund",
+      "parentEventId": "opennexus-india-talk",
+      "place": "Bengaluru, India",
+      "start": "2027-09-09", "end": "2027-09-10",
+      "url": "https://events.linuxfoundation.org/open-nexus-india/",
+      "extra": "https://events.linuxfoundation.org/wp-content/uploads/2026/11/sponsor-open-nexus-india-2027_110726.pdf",
+      "status": "Watch for 2027 applications",
+      "coverage": "The organizer lists a scholarship fund. The award amount and covered expenses are pending.",
+      "eligibility": "Active, unsponsored community members from underrepresented groups who need financial assistance.",
+      "gaps": "The event page has yet to publish an application form, deadline or travel terms."
+    }
+  ],
+  "updates": {
+    "KubeCon + CloudNativeCon Europe travel fund": {
+      "parentEventId": "kubecon-europe-main-cfp-talk",
+      "coverage": "Economy flight or train, event hotel plus the preceding night, and airport transfers.",
+      "payment": "Reimbursed after attendance",
+      "eligibility": "Active community members who need funding and cannot get travel support from their employer.",
+      "gaps": "Visa fees, meals, insurance and registration are outside the listed travel expenses."
+    },
+    "KubeCon Europe — Dan Kohn scholarship": {
+      "parentEventId": "kubecon-europe-main-cfp-talk",
+      "eligibility": "Unsponsored active community members or maintainers from underrepresented groups who need help attending.",
+      "payment": "Complimentary registration pass"
+    },
+    "PyCon DE": {
+      "fundingViaId": "pycon-de-2027-financial-aid-funding"
+    },
+    "PyCon DE 2027 financial aid": {
+      "parentEventId": "pycon-de-talk",
+      "coverage": "Up to €650 towards intercontinental travel, plus a conference ticket and shared hotel.",
+      "payment": "Hotel booked for you. Travel reimbursed after the event against approved receipts."
+    },
+    "Open Repositories 2027 scholarship": {
+      "coverage": "For applicants from India, US$2,000 towards travel and incidentals, hotel for 5–10 June, registration and two dinners.",
+      "payment": "Travel stipend. You book travel. The organizer arranges registration and hotel.",
+      "gaps": "Travel and incidentals share the US$2,000 cap. Visa arrangements are your responsibility. The organizer gives no stipend payment date."
+    },
+    "PyCascades 2027 grants": {
+      "coverage": "Up to US$500. Eligible expenses include airfare, lodging, local transport and a food allowance.",
+      "payment": "Reimbursed after attendance and receipt submission",
+      "eligibility": "Anyone who needs financial assistance to attend. Speakers and Python community contributors are among the priority groups."
+    },
+    "Nullcon Goa 2027 scholarships": {
+      "status": "Closed", "deadline": "2026-11-23", "cutoff": "Exact cutoff not published",
+      "eligibility": "Student and independent bug bounty researcher tracks.",
+      "gaps": "Applications closed on 23 November 2026."
+    }
+  }
+}

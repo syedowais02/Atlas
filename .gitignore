@@ -1,0 +1,11 @@
+node_modules/
+.sites-runtime/
+*.log
+state/*.lock
+state/*.tmp
+dist/*.tmp
+web/
+.vercel/
+.env
+.env.*
+!.env.example

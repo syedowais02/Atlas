@@ -1,0 +1,52 @@
+{
+  "checked": "2026-11-29",
+  "additions": [
+    {
+      "event": "using std::cpp 2027", "category": "talk", "status": "Open",
+      "start": "2027-03-08", "end": "2027-03-10", "place": "Leganés, Madrid, Spain",
+      "deadline": "2026-12-08", "cutoff": "Extended deadline. The organizer gives a date only.",
+      "match": "gRPC streaming and backpressure in a C++ client",
+      "coverage": "Speaker travel and accommodation funding is unverified.",
+      "description": "A modern C++ conference at Universidad Carlos III de Madrid. Propose a 5-, 30- or 60-minute talk in English.",
+      "url": "https://eventos.uc3m.es/156032/section/67733/using-std-cpp-2027.html",
+      "extra": "https://easychair.org/conferences/?conf=usingstdcpp2027"
+    },
+    {
+      "event": "C++Now 2027", "category": "talk", "status": "Watch — 2027 call pending",
+      "start": "2027-05-17", "end": "2027-05-21", "place": "Aspen, Colorado, USA",
+      "description": "A technical C++ conference for library authors, compiler developers and programmers interested in the future of the language.",
+      "coverage": "Travel funding for 2027 is unverified.",
+      "url": "https://cppnow.org/"
+    },
+    {
+      "event": "ACCU on Sea 2027", "category": "talk", "status": "Watch — organizer says the speaker call is coming soon",
+      "start": "2027-06-29", "end": "2027-07-02", "place": "Folkestone, UK",
+      "description": "C++ and software development. The main conference runs 29 June to 2 July, following workshops on 27 and 28 June.",
+      "coverage": "Speaker travel and accommodation funding is unverified.",
+      "url": "https://accuonsea.uk/", "extra": "https://accuonsea.uk/news/announcing-accu-on-sea-2027/"
+    },
+    {
+      "event": "CppCon 2027", "category": "talk", "status": "Watch — 2027 call pending",
+      "start": "2027-09-18", "end": "2027-09-24", "place": "2027 venue to be confirmed",
+      "description": "CppCon brings together C++ developers across the industry. The announced dates cover the full event.",
+      "coverage": "The 2027 scholarship terms are unverified.",
+      "url": "https://cppcon.org/submissions/", "extra": "https://cppcon.org/cppcon-2026-wrap-up/"
+    },
+    {
+      "event": "CppCon 2026", "category": "talk", "status": "Concluded",
+      "start": "2026-09-14", "end": "2026-09-18", "place": "Aurora, Colorado, USA",
+      "description": "The 2026 main program took place at the Gaylord Rockies in Aurora.",
+      "url": "https://cppcon.org/cppcon-2026-timeline/", "extra": "https://cppcon.org/cppcon-2026-registration-is-open/"
+    },
+    {
+      "event": "Software Architects Bangalore — December meetup", "category": "talk", "status": "Open",
+      "start": "2026-12-19", "end": "2026-12-19", "place": "Bengaluru, India",
+      "cutoff": "The organizers ask speakers to nominate themselves early for four slots. They have not published a closing date.",
+      "match": "gRPC load balancing or slow consumers",
+      "coverage": "Travel reimbursement is unverified.",
+      "description": "Four speaker slots on AI, cloud-native scalability and security. Nominate a 30- or 45-minute talk including questions.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdeCD4ePJvBuWEg2HOAh9XhhgKQ9HJBXHw9Ns8avhpAXB4QKQ/viewform?usp=publish-editor",
+      "extra": "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/"
+    }
+  ]
+}

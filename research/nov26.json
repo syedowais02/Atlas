@@ -1,0 +1,104 @@
+{
+  "checked": "2026-11-26",
+  "additions": [
+    {
+      "event": "Open Source Observability Day 2027",
+      "category": "talk",
+      "status": "Open — exact cutoff unverified",
+      "deadline": null,
+      "cutoff": "End of December 2026; exact date and timezone not published",
+      "start": "2027-02-03", "end": "2027-02-03", "place": "Ghent, Belgium",
+      "match": "OTel restart/data loss; retry telemetry",
+      "funding": "Free entry only verified",
+      "details": "30- or 45-minute talks on open source observability. Conference is free; travel and accommodation support are not stated.",
+      "action": "Strong fit for a measured Collector restart experiment. Confirm the precise cutoff and travel support before planning a trip.",
+      "url": "https://osoday.com/call-for-papers", "extra": "https://osoday.com/",
+      "priority": "Strong fit"
+    },
+    {
+      "event": "Gophercamp 2027", "category": "talk", "status": "Open",
+      "deadline": "2027-02-28", "cutoff": "23:59 CET (UTC+1)",
+      "start": "2027-04-22", "end": "2027-04-23", "place": "Brno, Czechia",
+      "match": "gRPC retries; slow consumers; Go networking",
+      "funding": "Ticket only verified",
+      "details": "Go conference welcoming first-time speakers. 30-minute talks, 10-minute lightning talks, and workshops. Speaker entry is free; travel/hotel support not verified.",
+      "action": "Good candidate for a focused Go/gRPC lab talk. Workshops run 22 April; the main conference is 23 April.",
+      "url": "https://sessionize.com/gophercamp27", "extra": "https://gophercamp.cz/", "priority": "Strong fit"
+    },
+    {
+      "event": "Open Community Experience (OCX) 2027", "category": "talk", "status": "Open",
+      "deadline": "2026-12-06", "cutoff": "Deadline day published; exact cutoff and timezone not stated",
+      "start": "2027-04-13", "end": "2027-04-15", "place": "Brussels, Belgium",
+      "match": "OTel restart; gRPC resilience; open source contributions",
+      "funding": "Ticket only — self-funded travel",
+      "details": "Eclipse Foundation conference. Modern software development includes cloud native, DevOps and architecture. First-time speakers welcome. Pass and speaker dinner included; speakers pay for travel and accommodation.",
+      "action": "Use a working implementation and concrete findings. Final deadline is 6 December; the early deadline has passed.",
+      "url": "https://ocxconf.org/call-for-proposals/", "extra": "https://ocxconf.org/", "priority": "Good fit"
+    },
+    {
+      "event": "ContainerDays / AI Context Warsaw 2027", "category": "talk", "status": "Open — date conflict",
+      "deadline": "2026-12-15", "cutoff": "Use earlier body deadline: 15 Dec 23:59 CET. Portal header says 1 Mar 2027, after the event; confirm with organizers.",
+      "start": "2027-02-23", "end": "2027-02-24", "place": "Warsaw, Poland",
+      "match": "gRPC balancing/retries; OTel reliability",
+      "funding": "No travel or hotel",
+      "details": "Go, networking, observability and cloud native tracks. 15-minute lightning talks, 30-minute talks, 60-minute workshops. Travel and accommodation explicitly excluded.",
+      "action": "Submit by the earlier published date if pursuing. Obtain deadline clarification; do not rely on the contradictory portal header.",
+      "url": "https://sessionize.com/containerdays-ai-context-warsaw-2027/", "extra": "https://www.containerdays.io/containerdays-warsaw-2027/", "priority": "Good fit"
+    },
+    {
+      "event": "ContainerDays / AI Context London 2027", "category": "talk", "status": "Closed",
+      "deadline": "2026-11-15", "cutoff": "Portal confirms closed; timezone labels conflict but date is past",
+      "start": "2027-02-10", "end": "2027-02-11", "place": "London, UK",
+      "match": "gRPC networking; OTel reliability", "funding": "No travel or hotel",
+      "details": "Official Sessionize page says submissions are no longer possible. Some discovery sites still list 1 December, which is not the current portal deadline.",
+      "action": "Archive this edition. Travel and accommodation are explicitly not covered.",
+      "url": "https://sessionize.com/london-containerdays-and-ai-context-2027", "extra": "https://www.containerdays.io/containerdays-london-2027/"
+    },
+    {
+      "event": "Code Europe AI 2027", "category": "talk", "status": "Open — adaptation required",
+      "deadline": "2027-03-14", "cutoff": "23:59 CET (UTC+1)",
+      "start": "2027-04-21", "end": "2027-04-22", "place": "Warsaw, Poland / online",
+      "match": "OTel reliability or gRPC latency with a real AI-infrastructure experiment",
+      "funding": "Travel + hotel",
+      "details": "Organizer books economy flights and hotel; up to two hotel nights for international speakers, pass and speaker dinner. Visa, other meals, insurance and local transport not specified. Online day is 21 April; Warsaw day is 22 April.",
+      "action": "Conditional fit: build and measure an AI infrastructure example first. This is a senior technical audience; avoid relabeling a generic gRPC talk. Up to three proposals.",
+      "url": "https://www.codeeurope.pl/cfp", "extra": "", "priority": "Adaptation required"
+    },
+    {
+      "event": "Azure User Group Vadodara", "category": "talk", "status": "Verify — conflicting cutoff",
+      "deadline": null, "cutoff": "Portal says 11 Sep 2027 00:00 IST; body says 13 July without a year. Ongoing intake; clarify before relying on either.",
+      "start": null, "end": null, "period": "Recurring; dates listed from Nov 2026 to Aug 2027", "place": "Vadodara, India",
+      "match": "OTel or gRPC cloud-native demos adapted to Azure", "funding": "Not verified",
+      "details": "First-time speakers welcomed, with 15-minute lightning talks, 45-minute sessions and live demos. Listed dates include 28 Nov and 26 Dec 2026; an open intake does not guarantee a slot on a specific date.",
+      "action": "Confirm next available slot, format and correct deadline. Useful India community lead with Azure examples.",
+      "url": "https://sessionize.com/azure-user-group-vadodara/", "extra": "https://www.azureugvadodara.com/", "format": "Meetup series", "priority": "Adaptation required"
+    },
+    {
+      "event": "PASC27 student travel grants", "category": "funding", "status": "Announced — form not yet available",
+      "deadline": "2027-04-02", "cutoff": "Deadline day published; cutoff time/timezone not stated",
+      "start": "2027-06-28", "end": "2027-06-30", "place": "Lugano, Switzerland",
+      "eligibility": "Undergraduate or graduate student; SIGHPC membership in good standing; advisor support letter and institutional email. HPC/scientific-computing interest needed.",
+      "coverage": "Registration plus a travel allowance up to US$1,600 for students traveling from outside Europe. Four awards advertised.",
+      "gaps": "Capped support, not full funding. Budget must explain any shortfall. Application form is still pending. Cannot combine this route with PASC ACM Student Research Competition travel support.",
+      "action": "Watch for the form; prepare a realistic India-to-Switzerland budget and advisor letter. A conference contribution is preferred but not required.",
+      "url": "https://pasc-conference.org/pasc27/about/student-travel-grants/", "extra": "https://pasc-conference.org/pasc27/", "funding": "Capped support"
+    },
+    {
+      "event": "ISPASS 2027 student travel grants", "category": "funding", "status": "Watch — 2027 funding unconfirmed",
+      "deadline": null, "cutoff": "Dates and amount TBA; 2027 sponsorship not confirmed",
+      "start": "2027-05-09", "end": "2027-05-11", "place": "New York, USA",
+      "eligibility": "Undergraduate or graduate student interested in systems/software performance. An accepted paper is not mandatory under the described past programme.",
+      "coverage": "Historical programme reimburses approved expenses after the conference; 2027 award availability and amount remain unconfirmed.",
+      "gaps": "This is a watchlist lead, not an open or fully funded award. Advisor letter must address funding and costs beyond the grant.",
+      "action": "Monitor for a confirmed 2027 call. Keep receipts if eventually awarded; check the final terms.",
+      "url": "https://ispass.org/2027/student-travel-grants/", "extra": "https://ispass.org/2027/", "funding": "Not verified"
+    }
+  ],
+  "updates": {
+    "FOSS United Chennai — November meetup": {"status": "Closed — published date passed", "cutoff": "25 November 2026; exact cutoff not published", "action": "Published deadline has passed. Website still displays a Closing Soon badge; do not treat that as a fresh open CFP.", "checked": "2026-11-26"},
+    "FOSS United Lucknow — November meetup": {"status": "Event concluded", "action": "The listed 21 November event has passed. Watch the chapter for its next meetup."},
+    "Internet Society Fellowship 2027": {"status": "Conditional — prerequisite enrollment date passed", "action": "Continue only if already enrolled before the stated 22 November prerequisite date, or if the organizer confirms eligibility. Do not present 18 December as an unrestricted new-entrant deadline."},
+    "FOST India — apidays evolution": {"checked": "2026-11-26", "status": "Watch — confirm 2027 call", "action": "Header still says August 2027 at Conrad Bengaluru, while body text references 2026. General apidays application exists; exact 2027 dates and availability require confirmation."},
+    "apidays — general speaker application": {"checked": "2026-11-26"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "checked": "2026-11-29",
+  "editions": [
+    {"event":"GopherConAU 2027","start":"2027-11-10","end":"2027-11-12","place":"Sydney, Australia","url":"https://gophercon.com.au/","status":"Watch — speaker call not announced"},
+    {"event":"GopherCon Japan 2027","start":"2027-02-13","end":"2027-02-14","place":"Tokyo, Japan","extra":"https://gophercon.jp/2027/","status":"Closed"},
+    {"event":"GopherCon South Africa","start":"2027-02-17","end":"2027-02-18","place":"Johannesburg, South Africa"},
+    {"event":"GopherCon India 2026","extra":"https://gopherconindia.org/"}
+  ]
+}

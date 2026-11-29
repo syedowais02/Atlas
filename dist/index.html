@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211e27">
+  <meta name="description" content="Browse tech conferences by community, city and date. Find open speaker calls and save events.">
+  <title>Speaker Atlas — Conference directory</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to events</a>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="brand" href="#events"><span class="brandmark" aria-hidden="true">◒</span>Speaker Atlas</a>
+    <nav aria-label="Main navigation">
+      <a href="#events" data-nav="events">Events</a>
+      <a href="#calls" data-nav="calls">Open calls</a>
+      <a href="#funding" data-nav="funding">Funding</a>
+      <a href="#saved" data-nav="saved">Saved <span id="saved-count">0</span></a>
+    </nav>
+  </div></header>
+  <main class="wrap">
+    <section class="intro">
+      <div class="hero-copy"><p class="overline" id="subtitle">Conference directory</p><h1 id="title">Conference atlas</h1><p id="hero-caption">Explore in-person conferences by subject and community.</p></div>
+    </section>
+    <section id="directory" aria-label="Browse events" tabindex="-1">
+      <section class="communities" id="communities" aria-labelledby="community-label"><div class="community-head"><h2 id="community-label">Explore communities</h2><button id="all-communities" class="link" hidden>All communities</button><select id="extra-families" aria-label="More communities"><option>More communities</option></select></div>
+        <div id="family-buttons" class="family-buttons"></div>
+      </section>
+      <div id="award-types" role="group" aria-label="Funding for" hidden><button data-award="">All funding</button><button data-award="attendee">Attendee scholarships &amp; grants</button><button data-award="speaker">Speaker support</button></div>
+      <div class="toolbar">
+        <label class="search"><span aria-hidden="true" class="glass"></span><input type="search" id="search" placeholder="Search conferences or cities" aria-label="Search conferences or cities"></label>
+        <label>Location<select id="region"><option value="">Anywhere</option><option value="india">India</option><option value="international">International</option></select></label>
+        <label>Topic<select id="topic"><option value="">All topics</option></select></label>
+        <label>Event month<select id="month"><option value="">Any month</option></select></label>
+        <label id="funding-field" hidden>Travel support<select id="funding"><option value="">Any support</option></select></label>
+      </div>
+      <div class="result-head"><h2 id="count" aria-live="polite">Loading events…</h2><button type="button" class="link" id="clear" hidden>Clear filters</button><label class="sort">Sort <select id="sort"><option value="start">Event date</option><option value="deadline">Call deadline</option><option value="name">Name</option></select></label></div>
+      <div id="results"></div>
+      <button type="button" id="more" class="more" hidden>Show more events</button>
+      <div id="family-context"></div>
+      <noscript>Enable JavaScript to browse this directory.</noscript>
+    </section>
+  </main>
+  <footer class="wrap foot"><a href="#events">Speaker Atlas</a><a href="conference-data-license.txt">Directory credits</a><span id="freshness"></span><button class="link" id="refresh" hidden>Refresh events</button><button class="link" id="export">Export list</button><button class="link" id="backup" hidden>Back up saved events</button></footer>
+  <dialog id="detail" aria-labelledby="detail-title"><button id="close" type="button" class="close" aria-label="Close details">×</button><div id="detail-body"></div></dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>
