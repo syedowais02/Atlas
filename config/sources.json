@@ -8,6 +8,13 @@
   "maxDetailSources": 106,
   "maxNewDetailSources": 20,
   "discovery": {
+    "organizers": [
+      {"adapter":"hasgeek-index","url":"https://hasgeek.com/rootconf/"},
+      {"adapter":"hasgeek-index","url":"https://hasgeek.com/bengalurusystemsmeetup/"},
+      {"adapter":"apidays-index","url":"https://www.apidays.global/"},
+      {"adapter":"srecon-index","url":"https://www.usenix.org/conferences/srecon"},
+      {"adapter":"cppnow-portal","url":"https://speak.cppnow.org/"}
+    ],
     "icannFellowships": {"enabled": true, "url": "https://www.icann.org/fellowshipprogram"},
     "goWiki": {"enabled": true, "url":"https://go.dev/wiki/Conferences"},
     "confsTech": {"enabled": true, "topics": ["golang", "cpp", "devops", "sre", "api", "networking", "opensource", "testing", "data", "python"]},

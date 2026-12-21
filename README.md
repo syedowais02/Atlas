@@ -50,6 +50,10 @@ Edit **config/sources.json** to set the interval, selected topics, request limit
 | [using std::cpp](https://eventos.uc3m.es/156032/section/67733/using-std-cpp-2027.html) | Read the university's call for talks, submission deadline and conference dates. |
 | [DevOpsDays](https://devopsdays.org/events/) | Discover events from the upcoming-events directory. |
 | [Go Wiki conference calendar](https://go.dev/wiki/Conferences) | Discover upcoming Go conferences with published dates and organizer links. A listed CFP link alone does not establish that submissions are open. |
+| HasGeek | Discover in-person events from Rootconf and Bengaluru Systems. Check the submission forms for dated platform engineering meetups and the rolling systems call. |
+| apidays | Follow calendar links to city editions and check the year and venue. Month-only announcements can be filtered by month. |
+| USENIX SREcon | Track regular talks, lightning talks, and attendee grant applications independently. |
+| C++Now | Check the organizer’s submission portal for the current edition and deadline, and read its linked announcement for speaker support. |
 | [FOSS United](https://fossunited.org/events) | Discover Indian community events from the event cards. |
 | Sessionize CFPs | Parse supported event dates, location, opening date, closing date and portal availability. Use exact UTC cutoffs when present. |
 | pretalx CFPs | Parse the supported closing-date template and public event metadata. Convert explicit organizer timezones; ambiguous times remain unverified. |

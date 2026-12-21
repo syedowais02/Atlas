@@ -56,7 +56,8 @@ export function topicsOf(row) {
     .map(source => source.id.match(/^confs-\d{4}-([a-z]+)$/)?.[1]).filter(Boolean);
   const fromText = text => topicRules.filter(([,pattern]) => pattern.test(text)).map(([label])=>label);
   const named = fromText(row.event);
-  const tags = named.length ? named : fromText(directoryTopics.join(' '));
+  const tags = [...new Set([...(named.length ? named : fromText(directoryTopics.join(' '))),...fromText((row.organizerTopics || []).join(' '))])];
+  if(row.organizerTopics?.includes('distributed systems')) tags.push('Backend & distributed systems');
   if (directoryTopics.includes('cpp') && !tags.includes('C++')) tags.push('C++');
   if (familyOf(row) === 'gophercon') return ['Go',...tags.filter(tag=>tag!=='Go')];
   return tags;
@@ -79,6 +80,7 @@ export function isUpcoming(row, now = new Date()) {
   if (row.recurring) return true;
   const lastDay = row.end || row.start;
   if (lastDay) return lastDay >= todayIST(now);
+  if (row.eventMonth) return row.eventMonth >= todayIST(now).slice(0,7);
   const edition = row.event.match(/\b(20\d{2})\b/)?.[1] ||
     row.eventURL?.match(/devopsdays\.org\/events\/(20\d{2})-/)?.[1];
   return !edition || edition >= todayIST(now).slice(0,4);
@@ -138,7 +140,7 @@ export function browse(rows, state, saved = {}, now = new Date()) {
     const family = familyOf(row);
     if (state.family && state.family !== family) return false;
     if (state.region && state.region !== row.region) return false;
-    if (state.month && state.month !== row.start?.slice(0,7)) return false;
+    if (state.month && state.month !== (row.start?.slice(0,7) || row.eventMonth)) return false;
     if (state.funding && state.funding !== row.fundingTier) return false;
     const tags = topicsOf(row);
     if (state.topic && !tags.includes(state.topic)) return false;
@@ -152,7 +154,7 @@ export function browse(rows, state, saved = {}, now = new Date()) {
   return results.sort((a,b) => {
     if (key === 'name') return a.event.localeCompare(b.event);
     const date = row => key === 'deadline' ? (row.deadlineAt || row.deadline || '9999') :
-      row.recurring && row.start < todayIST(now) ? '9999' : row.start || '9999';
+      row.recurring && row.start < todayIST(now) ? '9999' : row.start || (row.eventMonth && row.eventMonth+'-99') || '9999';
     return date(a).localeCompare(date(b)) || a.event.localeCompare(b.event);
   });
 }

@@ -4,6 +4,7 @@ import {parseBangaloreNomination} from './adapters.mjs';
 import {parseGrantDirectory} from './grant-discovery.mjs';
 import {parseGrantTerms} from './grant-terms.mjs';
 import {parseCncfGrants} from './cncf-grants.mjs';
+import {collectOrganizers} from './organizer-pages.mjs';
 import {directorySnapshot} from '../../dist/attendance.js';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -76,7 +77,7 @@ export function discoverySources(config,now) {
   if(config.discovery.fossUnited?.enabled)descriptors.push({id:'foss-directory',label:'FOSS United upcoming events',kind:'directory',adapter:'foss-directory',url:config.discovery.fossUnited.url});
   return descriptors;
 }
-function detailSources(curated,discovered,config) {
+function detailSources(curated,discovered,config,managed=new Set()) {
   const map=new Map();
   const directoryURL=config.discovery.icannFellowships?.enabled ? canonicalURL(config.discovery.icannFellowships.url) : null;
   const add=(row,isNew=false)=>{
@@ -87,7 +88,7 @@ function detailSources(curated,discovered,config) {
     const urls=[row.url,row.extra,...(row.sources||[])].filter(u=>httpsURL(u));
     const url=urls.find(u=>parser(u)!=='monitor')||row.url;
     if(!httpsURL(url))return;
-    const adapter=parser(url);if(isNew&&adapter==='monitor')return;
+    const adapter=parser(url);if((isNew||managed.has(row.id))&&adapter==='monitor')return;
     const normalized=canonicalURL(url);if(normalized===directoryURL)return;
     // GopherCon publishes its CFP news and its scholarship on the same homepage.
     const key=adapter==='grant-terms' && normalized==='https://gophercon.eu/' ? normalized+'|scholarship' : normalized;
@@ -117,8 +118,18 @@ export async function runCollection({onProgress=()=>{},now=new Date(),client,sta
       if(source.adapter==='icann-fellowships')source.targetIds=curated.opportunities.filter(row=>row.category==='funding'&&canonicalURL(row.url)===canonicalURL(source.url)).map(row=>row.id);
     }
     await run(directories);
+    const organizers=await collectOrganizers(config.discovery.organizers||[],get,state.sources,config,new Date());
+    for(const [id,source] of Object.entries(state.sources))if(source.kind==='organizer' && !organizers[id])delete state.sources[id];
+    Object.assign(state.sources,organizers);
+    touched.push(...Object.keys(organizers));
+    completed+=Object.keys(organizers).length;total+=Object.keys(organizers).length;onProgress({completed,total});
     const discovered=composeData(curated,state,config,now);
-    const details=detailSources(curated,discovered,config);await run(details.descriptors);
+    const managed=new Set(discovered.opportunities.filter(r=>r.sync.sources.some(s=>s.kind==='organizer' || s.id.startsWith('organizer-'))).map(r=>r.id));
+    // Retire old generic monitors when a dedicated organizer adapter owns the row.
+    for(const [id,s] of Object.entries(state.sources)){
+      if(s.adapter==='monitor' && s.targetIds?.length && s.targetIds.every(key=>managed.has(key)))delete state.sources[id];
+    }
+    const details=detailSources(curated,discovered,config,managed);await run(details.descriptors);
     const finishedAt=new Date().toISOString();const failed=touched.filter(id=>state.sources[id].status==='error').length;
     state.lastRun={startedAt,finishedAt,status:failed===touched.length?'failed':failed?'partial':'succeeded',successful:touched.length-failed,failed,total:touched.length,deferred:details.deferred};
     const output=composeData(curated,state,config,new Date(finishedAt));state.catalog=Object.fromEntries(output.opportunities.filter(r=>r.origin==='automatic').map(r=>[r.id,r]));state.changes=output.sync.changes;state.published=publishedFields(output);

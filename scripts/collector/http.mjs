@@ -8,12 +8,12 @@ export function createClient(config,fetcher=fetch) {
     let release;const gate=new Promise(resolve=>{release=resolve;});hostTails.set(host,gate);
     await prior;await delay(config.perHostDelayMs);release();
   }
-  return async function get(url,previous={}) {
+  return async function get(url,previous={},accept='application/json,text/html;q=0.9,*/*;q=0.5') {
     if(!httpsURL(url))throw new Error('Only public HTTPS source URLs are supported.');
     for(let attempt=0;attempt<2;attempt++){
       await pace(url);let response;
       try {
-        response=await fetcher(url,{headers:{'User-Agent':'SpeakerAtlas/1.0 (conference CFP research)','Accept':'application/json,text/html;q=0.9,*/*;q=0.5',...(previous.etag?{'If-None-Match':previous.etag}:{}),...(previous.lastModified?{'If-Modified-Since':previous.lastModified}:{})},signal:AbortSignal.timeout(config.requestTimeoutMs)});
+        response=await fetcher(url,{headers:{'User-Agent':'SpeakerAtlas/1.0 (conference CFP research)','Accept':accept,'Accept-Language':'en',...(previous.etag?{'If-None-Match':previous.etag}:{}),...(previous.lastModified?{'If-Modified-Since':previous.lastModified}:{})},signal:AbortSignal.timeout(config.requestTimeoutMs)});
         if(!httpsURL(response.url||url))throw new Error('Source redirected away from HTTPS.');
         if(response.status===304)return {notModified:true,etag:previous.etag,lastModified:previous.lastModified};
         if((response.status===429||response.status>=500)&&attempt===0){const seconds=Number(response.headers.get('retry-after'));await response.body?.cancel();if(seconds>30)throw new Error('Source requested a later retry; deferred until the next run.');await delay(Number.isFinite(seconds)&&seconds>0?seconds*1000:1000);continue;}

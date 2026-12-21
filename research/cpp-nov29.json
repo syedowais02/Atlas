@@ -15,7 +15,10 @@
       "event": "C++Now 2027", "category": "talk", "status": "Watch — 2027 call pending",
       "start": "2027-05-17", "end": "2027-05-21", "place": "Aspen, Colorado, USA",
       "description": "A technical C++ conference for library authors, compiler developers and programmers interested in the future of the language.",
-      "coverage": "Travel funding for 2027 is unverified.",
+      "funding": "No travel or hotel",
+      "coverage": "The 2027 announcement says regular speakers pay for their own travel and lodging. Registration support depends on session length.",
+      "gaps": "Travel assistance for student volunteers is a separate program.",
+      "extra": "https://cppnow.org/announcements/2026/11/2027-call-for-submissions/",
       "url": "https://cppnow.org/"
     },
     {

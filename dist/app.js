@@ -132,7 +132,7 @@ function acceptData(next) {
   el('extra-families').innerHTML = option('','More communities') + Object.entries(families)
     .filter(([key]) => !primaryFamilies.includes(key) && listedFamilies.has(key))
     .map(([key,label]) => option(key,label)).join('');
-  const months = [...new Set(data.opportunities.map(row => row.start?.slice(0,7)).filter(Boolean))].sort();
+  const months = [...new Set(data.opportunities.map(row => row.start?.slice(0,7) || row.eventMonth).filter(Boolean))].sort();
   el('month').innerHTML = option('','Any month')+months.map(month=>option(month,monthName(month))).join('');
   const updated = data.sync?.lastRun?.finishedAt || data.generatedAt || data.updated;
   el('freshness').textContent = updated ? 'Updated '+displayDate(new Date(Date.parse(updated)+19800000).toISOString().slice(0,10),true) : '';
@@ -193,7 +193,7 @@ function render() {
   el('count').textContent = matches.length+' '+(matches.length===1?noun:plural);
   let group = '', markup = '';
   for (const row of matches.slice(0,limit)) {
-    const month = (!row.recurring || row.start >= todayIST()) && row.start ? row.start.slice(0,7) : 'unknown';
+    const month = (!row.recurring || row.start >= todayIST()) && row.start ? row.start.slice(0,7) : row.eventMonth || 'unknown';
     if (sort === 'start' && month !== group) {
       group = month;
       markup += '<h3 class="month-head">'+(month==='unknown'?'Dates to be announced':monthName(month))+'</h3>';
